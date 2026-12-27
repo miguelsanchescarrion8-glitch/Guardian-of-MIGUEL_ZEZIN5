@@ -1,0 +1,13 @@
+
+{
+  "name": "guardian-of-miguel-zezin5",
+  "version": "1.0.0",
+  "description": "Discord Anti-Raid Security Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.25.1"
+  }
+}
